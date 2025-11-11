@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: cpps-fastapi
+    env: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+    healthCheckPath: /health
+

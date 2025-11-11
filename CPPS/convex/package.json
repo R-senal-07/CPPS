@@ -1,0 +1,15 @@
+{
+  "name": "cpps-convex",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "convex dev",
+    "deploy": "convex deploy"
+  },
+  "dependencies": {
+    "convex": "1.15.0"
+  }
+}
+
+
